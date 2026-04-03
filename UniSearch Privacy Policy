@@ -1,0 +1,83 @@
+# Privacy Policy
+
+**UniSearch**
+**Effective Date: April 3, 2026**
+
+## Overview
+
+UniSearch ("the App") is a college search and test preparation tool for iOS. This privacy policy explains what data the App collects, how it is used, and your choices regarding that data.
+
+## Information We Collect
+
+### Information Stored on Your Device
+
+The App stores the following data locally on your device using standard iOS storage. This data never leaves your device and is not transmitted to any server:
+
+- **Saved universities** — Schools you bookmark, along with any application status tags (Safety, Target, Reach, Applied, Accepted) and personal notes you add.
+- **Quiz history** — Records of practice test attempts, including test type, scores, dates, and per-topic performance breakdowns.
+- **App preferences** — Sort settings, beta access status, and other local preferences.
+
+You can delete this data at any time by deleting the App from your device.
+
+### Information You Voluntarily Provide
+
+The App includes an optional contact form where you may enter your name, email address, and a message. This form opens your device's native Mail app to send the message — the App itself does not store, transmit, or process this information. Your email is handled entirely by your Mail app and email provider.
+
+### Information We Do Not Collect
+
+The App does **not** collect, store, or transmit:
+
+- Location data
+- Device identifiers or advertising IDs
+- Contacts, photos, or camera data
+- Health, fitness, or biometric data
+- Browsing or search history
+- Analytics or usage telemetry
+- Crash reports
+
+The App contains **no** analytics SDKs, advertising networks, or user tracking of any kind.
+
+## Third-Party Services
+
+The App fetches publicly available educational data from the following third-party services. Only search queries (such as university names or news topics) are sent to these services — no personal information is transmitted.
+
+| Service | Purpose | Privacy Policy |
+|---------|---------|----------------|
+| College Scorecard (api.data.gov) | University statistics (tuition, test scores, graduation rates) | https://www.data.gov/privacy-policy |
+| Wikipedia (en.wikipedia.org) | University descriptions, images, and alumni information | https://foundation.wikimedia.org/wiki/Privacy_policy |
+| Reddit (www.reddit.com) | Student discussions and testimonials | https://www.reddit.com/policies/privacy-policy |
+| YouTube API (googleapis.com) | Campus tour videos | https://policies.google.com/privacy |
+| Google News (news.google.com) | Higher education news articles | https://policies.google.com/privacy |
+| GNews (gnews.io) | News article search | https://gnews.io/privacy |
+| Niche (niche.com) | College grades and rankings | https://www.niche.com/about/privacy |
+| OpenSAT (pinesat.com) | SAT practice questions | https://pinesat.com |
+| RapidAPI University Data | University rankings | https://rapidapi.com/privacy |
+| Google Favicons (google.com) | University logo images | https://policies.google.com/privacy |
+
+All network requests use HTTPS encryption in transit. The App does not control the data practices of these third-party services, and we encourage you to review their respective privacy policies.
+
+## Data Sharing
+
+We do not sell, rent, or share any user data with third parties. The App does not contain advertising. No personal information is transmitted from the App to any server.
+
+## Data Retention
+
+All user data is stored locally on your device. There is no server-side data retention because no user data is sent to any server. Deleting the App removes all locally stored data.
+
+## Children's Privacy
+
+The App does not knowingly collect personal information from children under 13. The App is designed as an educational tool and does not require account creation or the submission of any personal data to function.
+
+## Security
+
+The App uses HTTPS for all network communications. API credentials are stored securely within the App bundle and are not exposed to users. All user data remains on-device and is not transmitted externally.
+
+## Changes to This Policy
+
+We may update this privacy policy from time to time. Any changes will be reflected by updating the effective date at the top of this page. Continued use of the App after changes constitutes acceptance of the updated policy.
+
+## Contact
+
+If you have questions about this privacy policy, you can reach us at:
+
+**Email:** unisearchapp@gmail.com
